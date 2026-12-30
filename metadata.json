@@ -1,0 +1,6 @@
+{
+  "name": "ENIGMA",
+  "description": "Beyond What You See. Beyond What You Know. A luxury AI-assisted mentalism and magic performance platform built with transparent, performer-controlled routines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
